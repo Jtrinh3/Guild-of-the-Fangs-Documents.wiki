@@ -1,1 +1,0 @@
-# Guild of the Fangs
