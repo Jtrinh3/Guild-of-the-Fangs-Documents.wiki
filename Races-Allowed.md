@@ -1,4 +1,4 @@
-This page lists all Races we allow on the server as well as any homebrew or modifications to them.
+This page lists all Races & Subraces we allow on the server as well as any homebrew or modifications to them.
 
 ## PHB 
 These races are a regular sight for most city folks.
