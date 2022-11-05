@@ -1,1 +1,0 @@
-This page list all races as well as any modifications, variants, and homebrew ones that we allow on the server.
